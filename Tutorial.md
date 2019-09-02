@@ -2,15 +2,9 @@ This tutorial will demonstrate the key functionality of the lazy library. For de
 
 
 ```
-setwd("/Users/xander.horn/Documents/Personal/lazy/R/")
-file.sources = list.files(pattern="*.R")
-sapply(file.sources,source,.GlobalEnv)
-
-library(data.table)
-library(lubridate)
-
 library(devtools)
 devtools::install_github("XanderHorn/lazy")
+library(lazy)
 
 # Tabular exploratory data analysis 
 out <- lazy::describe(iris)
