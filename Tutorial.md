@@ -84,11 +84,8 @@ out$pipeline
 # - Feature importance after fitting optimized pipeline
 out$feature.importance
 
-# - Model development documentation
-out$modelling.development.info
-
-# - Data pre-processing documentation
-out$pipeline$description
+# - Documentation
+out$documentation
 
 # - Model objects
 names(out$models)
